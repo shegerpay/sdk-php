@@ -1,9 +1,22 @@
 {
-  "name": "shegerpay/sdk",
-  "description": "Official PHP SDK for ShegerPay",
-  "version": "2.2.0",
-  "type": "library",
-  "license": "MIT",
-  "require": { "php": ">=7.4" },
-  "autoload": { "psr-4": { "ShegerPay\\": "src/" } }
+    "name": "shegerpay/shegerpay-php",
+    "description": "Official PHP SDK for the ShegerPay Payment Verification Gateway",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["shegerpay", "payments", "ethiopia", "verification", "cbe", "telebirr"],
+    "homepage": "https://shegerpay.com",
+    "authors": [
+        {
+            "name": "ShegerPay",
+            "email": "support@shegerpay.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "classmap": ["ShegerPay.php"]
+    }
 }
